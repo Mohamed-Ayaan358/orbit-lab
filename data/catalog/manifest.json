@@ -2,45 +2,45 @@
   "groups": [
     {
       "group": "active",
-      "file": "./data/catalog/snapshots/20261129T071904Z/active.json",
+      "file": "./data/catalog/snapshots/20261129T202719Z/active.json",
       "count": 16929,
       "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=json",
-      "retrieved_utc": "2026-11-29T07:19:04.647534+00:00",
+      "retrieved_utc": "2026-11-29T20:27:19.892751+00:00",
       "epoch_min": "2026-11-02T06:44:40.507296",
-      "epoch_max": "2026-11-29T07:58:22.550016",
-      "sha256": "837796a9a3f9fed8a8365bb6ffd2a9d3ebb4a3c4641b159076a0c8bd038f9020"
+      "epoch_max": "2026-12-01T23:30:19.764288",
+      "sha256": "52683dee680147bc10d2a73a7061b0ee52b37bf14559a1223e37b8c53adc0e63"
     },
     {
       "group": "fengyun-1c-debris",
-      "file": "./data/catalog/snapshots/20261129T071904Z/fengyun-1c-debris.json",
+      "file": "./data/catalog/snapshots/20261129T202719Z/fengyun-1c-debris.json",
       "count": 1990,
       "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=fengyun-1c-debris&FORMAT=json",
-      "retrieved_utc": "2026-11-29T07:19:04.647534+00:00",
+      "retrieved_utc": "2026-11-29T20:27:19.892751+00:00",
       "epoch_min": "2026-10-31T09:14:04.650720",
-      "epoch_max": "2026-11-28T23:20:28.794336",
-      "sha256": "116cfc7ba23bf072e979f98706d36e592ba3a6e13d3cde93435aabcffc2de71a"
+      "epoch_max": "2026-11-29T04:50:09.962016",
+      "sha256": "e4602477e951a746a29bd125e9b36802754a92e372de62bfcec1af628b7d1078"
     },
     {
       "group": "cosmos-2251-debris",
-      "file": "./data/catalog/snapshots/20261129T071904Z/cosmos-2251-debris.json",
+      "file": "./data/catalog/snapshots/20261129T202719Z/cosmos-2251-debris.json",
       "count": 582,
       "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=cosmos-2251-debris&FORMAT=json",
-      "retrieved_utc": "2026-11-29T07:19:04.647534+00:00",
+      "retrieved_utc": "2026-11-29T20:27:19.892751+00:00",
       "epoch_min": "2026-11-07T00:25:04.260288",
-      "epoch_max": "2026-11-28T23:18:58.889088",
-      "sha256": "83f6c13a4bea13000a468235f0dd23a1405a9a30b69f52f12f48d957d16c195b"
+      "epoch_max": "2026-11-29T04:47:04.443072",
+      "sha256": "437181a2ec147461367101b9b7e9b476ee881d9658e8f1406cc96869e7246842"
     },
     {
       "group": "iridium-33-debris",
-      "file": "./data/catalog/snapshots/20261129T071904Z/iridium-33-debris.json",
-      "count": 110,
+      "file": "./data/catalog/snapshots/20261129T202719Z/iridium-33-debris.json",
+      "count": 109,
       "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-33-debris&FORMAT=json",
-      "retrieved_utc": "2026-11-29T07:19:04.647534+00:00",
-      "epoch_min": "2026-10-30T10:02:33.051840",
-      "epoch_max": "2026-11-28T23:14:00.586176",
-      "sha256": "eba97acdd748c4e2a901a0bf5cb1c2d4e3e1784fc5cf71ec2ffd4f3ae6142056"
+      "retrieved_utc": "2026-11-29T20:27:19.892751+00:00",
+      "epoch_min": "2026-11-03T14:10:30.660096",
+      "epoch_max": "2026-11-29T04:38:50.438112",
+      "sha256": "e37164aa6513708a6bced9781ade6ea16a956858f442c44a01e2ee34d21cab54"
     }
   ],
-  "snapshot_id": "20261129T071904Z",
+  "snapshot_id": "20261129T202719Z",
   "note": "Selected public groups, not all objects in space. Snapshot, not live tracking."
 }
