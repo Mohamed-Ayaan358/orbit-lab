@@ -778,5 +778,15 @@
       "cosmos-2251-debris": 583,
       "iridium-33-debris": 108
     }
+  },
+  {
+    "snapshot_id": "20261206T202627Z",
+    "retrieved_utc": "2026-12-06T20:26:27.371354+00:00",
+    "counts": {
+      "active": 16930,
+      "fengyun-1c-debris": 1993,
+      "cosmos-2251-debris": 583,
+      "iridium-33-debris": 108
+    }
   }
 ]
