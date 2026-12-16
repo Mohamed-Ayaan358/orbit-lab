@@ -1,5 +1,5 @@
 {
-  "snapshot": "20261216T055416Z",
+  "snapshot": "20261216T170815Z",
   "date": "2026-12-16",
   "rows": 19646,
   "duplicate_ids_removed": 0,
@@ -7,9 +7,9 @@
     "active": 16963,
     "debris": 2683
   },
-  "older_than_14_days": 63,
+  "older_than_14_days": 65,
   "future_element_epochs": 1,
-  "epoch_min": "2026-11-17 18:21:49.610592+00:00",
+  "epoch_min": "2026-11-17 18:21:49.609728+00:00",
   "epoch_max": "2026-12-17 20:17:51.803808+00:00",
   "calibration_status": "catalog quality checks only; no physical calibration"
 }
