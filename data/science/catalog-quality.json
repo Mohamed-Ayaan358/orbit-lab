@@ -1,11 +1,11 @@
 {
-  "snapshot": "20261216T235954Z",
-  "date": "2026-12-16",
-  "rows": 19644,
+  "snapshot": "20261217T054537Z",
+  "date": "2026-12-17",
+  "rows": 19647,
   "duplicate_ids_removed": 0,
   "classes": {
-    "active": 16961,
-    "debris": 2683
+    "active": 16963,
+    "debris": 2684
   },
   "older_than_14_days": 72,
   "future_element_epochs": 1,
