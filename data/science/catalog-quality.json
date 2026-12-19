@@ -1,5 +1,5 @@
 {
-  "snapshot": "20261219T115659Z",
+  "snapshot": "20261219T165815Z",
   "date": "2026-12-19",
   "rows": 19639,
   "duplicate_ids_removed": 0,
@@ -7,7 +7,7 @@
     "active": 16954,
     "debris": 2685
   },
-  "older_than_14_days": 56,
+  "older_than_14_days": 55,
   "future_element_epochs": 2,
   "epoch_min": "2026-11-19 17:56:33.938592+00:00",
   "epoch_max": "2026-12-20 20:15:33.496416+00:00",
