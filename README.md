@@ -4,6 +4,8 @@ An interactive 3D Earth, catalog viewer and statistical population sandbox. The 
 
 **[Open Orbit Lab](https://mohamed-ayaan358.github.io/orbit-lab/)**
 
+![Orbit Lab showing satellites and debris moving around a 3D Earth](docs/orbit-lab.gif)
+
 ## What you can do
 
 - Explore a photographic Earth with clouds, atmosphere and day/night lighting.
