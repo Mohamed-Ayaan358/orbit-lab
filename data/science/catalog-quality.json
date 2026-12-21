@@ -1,15 +1,15 @@
 {
-  "snapshot": "20261221T052937Z",
+  "snapshot": "20261221T150325Z",
   "date": "2026-12-21",
-  "rows": 19633,
+  "rows": 19632,
   "duplicate_ids_removed": 0,
   "classes": {
     "active": 16949,
-    "debris": 2684
+    "debris": 2683
   },
-  "older_than_14_days": 47,
+  "older_than_14_days": 52,
   "future_element_epochs": 1,
-  "epoch_min": "2026-11-21 06:42:32.642208+00:00",
+  "epoch_min": "2026-11-21 19:32:12.336288+00:00",
   "epoch_max": "2026-12-23 03:14:41.959104+00:00",
   "calibration_status": "catalog quality checks only; no physical calibration"
 }
